@@ -9,7 +9,6 @@
 ~ (*) Bugfix
 # Note
 ```
-# Version 1.0.1
 
 ## ABILITIES
 ### Lance
