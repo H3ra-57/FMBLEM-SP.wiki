@@ -7,6 +7,9 @@ Weapons
 - Shimmering Fan, Dousing Whip, and Heretic Flag added
 - Thunder and Storm range increased to 1~3
 - Boltcall range increased to 2~3
+```diff
+I've just noticed when porting these over that i've listed the boltcall range change twice. Lol! I'm keeping it in for historical purposes
+```
 - Some thunder spells given other stat increases
 
 Combat Arts
