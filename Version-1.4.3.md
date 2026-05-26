@@ -1,0 +1,35 @@
+Abilities
+- Special class lines overhauled, with some standard lines altered in turn
+  - Given tier 1 variants
+  - Fencer line gives more Def/Res, and has changed effect
+  - Recruit line gives Dex and Avo instead of Spd and HP
+  - Journeyman line thresholds for extra attacks reduced
+  - Archer line gives Luck
+  - Hunter line no longer gives Hit, and reaches a max Bow Range of 1
+  - Hitman line gives Hit instead of Dex, and had its Spd bonus increased
+  - Ninja line fully overhauled
+    - Gives Dex instead of Res, and has a completely new effect
+  - Boxer line gives Luck and Dodge instead of Def and Res
+  - Red Mage line Str/Mag flipped, and has range restrictions on their extra spell action
+  - Crusader line adjusted
+    - Whole line debuffs Avo of target
+    - Crusader does not have innate effective damage
+    - Helsing can choose one of Beasts, Flying units, or Dragons to also be effective against 
+    - Holy Warrior is effective against all 3
+  - Ensign line no longer gives HP
+  - Pawn line gives Weight down instead of Avo
+  - Mage line gives Lck instead of Spd
+  - Warmage line overhauled
+    - Increased uses to all offensive spells
+    - May use offensive spells as any kind of weapon
+    - Elemental Master renamed to Blademancer's Bravado
+  - Pupil line's previous effect toned back, but gives better buffs and more uses to support spells
+  - Sister line given better stats, and buffs allies that are under attack
+  - Witch line given better stats, innate flying, Canter, and increased warp movement, but also a bow weakness
+  - Spiked Armor line scaling decreased slightly
+  - Laguz class lines given level 10 and level 20 versions
+- Counter Helix buffed
+- Overpower buffed
+- Vengeful Fighter nerfed
+- Overpower+ added
+- Arid Affinity added
