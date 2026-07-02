@@ -848,7 +848,7 @@ Storm Spin
 ## Channel
 ```diff
 ~ [/] Channel Land line Prt/Rsl reduced, but grants Con
-
+```
 
 # ACCESSORIES
 ## Magicite
