@@ -1,0 +1,1002 @@
+```diff
+! (!) New Feature
+! [R] Rework
++ [+] Buff
+~ [/] Sidegrade
+- [-] Nerf
+~ [=] Equivalence
+~ [$] Aesthetic
+~ (*) Bugfix
+# Note
+```
+# HOW TO PLAY
+- Typos fixed
+- Unit Creation guide added
+
+
+# NEW RULES
+- Dismounting rules added
+- Range and AOE separated
+
+
+# NEW FEATURES
+- Character Lookup page added
+  - credit to Panda on designing the first one for BRev, the design is taken from his
+- Learned Abilities, Class Abilities, and Lineages separated to their own pages
+- Armor and Accessories separated to their own pages
+
+
+# PLAYER UNITS
+- School-segmented spell slots deprecated
+> most of us play without it at this point, it's about time the old gameplay system gets left behind
+
+- Linear Wt sheet deprecated
+> i'll still make the one for fable, but i don't feel like supporting it at base anymore
+
+- Hit and Crit formulas updated
+```
+  - Phys Hit: Dex*1.5 + Lck*0.5
+  - Mag Hit:  Dex*0.5 + Lck*1.5
+  - Crit:     Dex*0.8 + Lck*0.1
+```
+
+- Base Combat Art slots raised to 4
+> more slots give you more to do with them
+
+- Max Stat Growth set to 100%
+> most people i have seen let it go to 100 anyways, so same deal with standardizing spell slot stuff
+
+- Status Lookup and Proc Calculator added
+> just a little more convenience for you all
+
+- Con can be affected by weapons and accessories
+> this is another thing that needed me to change a bunch of formulas on the sheet
+
+- Armor slot added
+
+- Weapon/Armor/Accessory activation buttons added
+
+- Flex CA/Ability slots added
+
+- Standard Base HP increased
+
+- Base HP Growth is now multiplied by 1.25* when calculating modified growths
+
+- Several other formulaic changes under the hood for stability/future-proofing
+
+
+# SKILLS
+## Transform
+```diff
+~ (*) No longer refers to Stake Your Claim, an ability that does not exist
+! [R] Hidden Arsenal and Stake Your Pride now made mutually exclusive
+# will be elaborated on later, but now they're essentially upgrades to Natural Branch
+```
+
+## (NEW!!) Stones
+```diff
+! (!) Officially added to SP
+# these patch notes will be comparing them to their iterations in Coalition/Pact
+! (!!!) Faekin, Constructkin, and Monsterkin added
+! [R] Dragonkin/Beastkin abilities removed, and Dragon of Hope/Power/Wisdom and Fleetfoot/Trickster/Warpath Beast no longer learnable normally; instead, units may choose a Stone Lineage at E+, which increases in level at C+, A+, and S+
++ [+] Given a free learned ability at C rank and S rank
+! [R] Determined Ingenuity and Mystic Armory now made mutually exclusive, and learned automatically at B+
+```
+
+## Tactics
+```diff
++ [+] Formation Planning moved to D+ rank
+! (!) Terrain Study added at B rank
+! (!) Weapon Study added at A+ rank
+~ [=] Advanced Techniques moved to S rank
+```
+
+## First Aid
+```diff
+~ [=] Bedside Care allows unit to perform on 2 allies, but HP gain reduced
+~ [=] Triage Artist allows unit to perform on 3 allies, but HP gain reduced
+~ [=] Triage Savant allows unit to perform on 4 allies, but HP gain reduced
+- [-] Triage Specialist now specifies that Revived allies are still considered Wounded until given Bedside Care
+~ [=] Advanced Triage allows unit to perform on 5 allies, but HP gain reduced
+```
+
+## Survival
+```diff
+- [-] Savvy Crafter and Master Crafter now specify crafting with Smithing
++ [+] As compensation, Master Crafter now yields 2x items when crafting with other life skills
+```
+
+## Smithing
+```diff
++ [+] Armor can now be custom forged in Hit & Avo
+```
+
+
+# ABILITIES
+## Sword
+```diff
+~ (*) Patience fixed; was not giving stat boosts
+- [-] Lightspeed Blade defense piercing: 50% → 33%
+```
+
+## Axe
+```diff
++ [+] Heavy Specialist stat bonuses: AS +5 → AS +5, Hit/Avo/Dodge +25
+```
+
+## Knife
+```diff
+Sly Maneuver
+- [-] no longer grants a free attack
++ [+] grants stat bonuses when inventory changes
++ [+] grants a free consumable use once per turn
+# whatthefuckwasieventhinking.gif
+```
+
+## Fan
+```diff
++ [+] Biting Back Atk scaling increased, and now scales Avo/Dodge as well
++ [+] Got the Guts HP threshold: 50% → 33%
+```
+
+## Baton
+```diff
++ [+] Radiant Cheer buffed slightly
++ [+] Rousing Form adjusted and buffed
+# grants allies more stats, and grants the user a lot more stats
+! [R] Blue Skies reworked
+# now uses ally stats rather than foe stats, playing more into baton's niche of chillin out with your homies.
+! [R] Rainbow World replaced with Reactive Reach
+! [R] Baton Pass reworked
+```
+
+## Anima
+```diff
+~ (*) Anima Boost fixed; was not giving all of its stat buffs
++ [+] Biased Cognition now grants Avo/Dodge as well
+! (!) Meteor Light added
+# hi semily.
+```
+
+## Light
+```diff
++ [+] Proof of Piety adjusted and buffed
+```
+
+## Dark
+```diff
+~ [=] Extinguisher moved to A rank and adjusted
+~ [=] Drain Essence moved to S rank and adjusted
+```
+
+## Armor
+```diff
+- [-] Overpower/+ weight activation threshold: 10 → 15 
+# since you can have more things on you at once, your equipment load needs to be heavier
+~ [/] Bull Rush no longer requires Armor, but effect nerfed
+```
+
+## Flying
+```diff
+- [-] Aerobatics Avo/Dodge gain: +20 → +15
+# calm down. this just slows down the scaling at the extremes.
+~ (*) Meteor Dive fixed; was not giving any stat buffs
+```
+
+## Transform
+```diff
++ [+] Hidden Arsenal now grants two more Natural Branch weapon types
++ [+] Stake Your Pride now grants stat boosts when equipped, and allows the Natural Branch weapon to grant Laguz Gauge
+# now you have a bit more of a choice of whether you want to branch (heh) out into other weapon types or focus on the one
++ [+] Laguz Effect Null renamed to Soan's Shield and buffed
++ [+] Stampede no longer requires transforming, and has a similar clause to Blow abilities
+# moving in a straight line is a rough condition, so now you don't have to wait to be transformed too. and now it also supports you if you're going on a rampage! bull barbarians about to go crazy
+- [-] Clan's Prime nerfed, but level requirement removed
+# another hidden warcrime pointed out by gizmo
++ [+] Beast Boost buffed
+- [-] Laguz Movement +1 removed
+# wholly obsoleted by Laguz Adept, which can be taken at level 1 with the same class point cost and a lower skill requirement, alongside being stronger.
+```
+
+## Stone (WIP)
+```diff
++ [+] Stone Preservation now guarantees durability preservation when spending more than one
+! (!) _ x5 added at D rank
+~ [/] Arcane Titan now increases Prt/Rsl instead of Atk
+! (!) Lucky Blow added at C rank
+- [-] Stonebound Rage moved to C rank
+! (!) Arcanabane and Armorbane added at C rank
+- [-] Monsterbane made exclusive to Monsterkin
++ [+] Audacious/Furtive Blessing renamed to Audacious/Furtive Force and buffed
++ [+] Wish of Preservation buffed
+! (!) _ x5 added at B rank
+~ [/] Mystic Armory grants 3 weapons for Ancient Power and replaces Ancient Power, but only allows unit to use Combat Arts of that type with Stones
++ [+] Artificed Zenith moved to A rank
++ [+] Bared Fangs damage bonus: 150% → 200%
++ [+] Gem of Temperance folded into Gem of Fortitude
++ [+] Gem of Justice buffed
++ [+] Gem of Prudence buffed
+! (!) Gem of _ x5 added at A rank
++ [+] Transformed Apotheosis buffed
+! (!) _ x3 added at S rank
+```
+
+## Leadership
+```diff
++ [+] Forceful Command buffed- now can reduce incoming damage
+! (!) Tyrannical Reign added
+# this is the start of adding 2 S rank abilities to every life skill
+```
+
+## Tactics
+```diff
++ [+] Committed Strike Atk: 3 → 5
++ [+] Ignis buffed- can proc on any attack
+# i don't know why it was restricted to standard attacks for so long here
++ [+] Quick Redesign moved to B rank
++ [+] Mastermind and Paragon moved to A rank
+```
+
+## Survival
+```diff
+! (!) Mega Munitions added
+```
+
+## Mercantile
+```diff
+! (!) Power of Money lets you spend multiple gems to gain up to Atk/Prt/Rsl +30
+! (!) Robber Baron added
++ [+] Convoy Access buffed
+```
+
+## Smithing
+```diff
+! (!) Ultraboost added (WIP)
++ [+] Quick Fix buffed
+```
+
+
+# CLASSES
+## Universal
+```diff
++ [+] Foot Movement +1 and Lucky Seven moved to Level 10, 1 pt
+# they aren't good, so may as well make them cheap as hell
+~ [=] Weapon Expert moved to Level 40, 4 pts
+
+Hobbyist line
+! [R] Master of Arms expanded into a full classline
+- [-] Master of Arms now requires 4 Weapons A+
+```
+
+## Swords
+```diff
++ [+] Myrmidon line now explicitly has better terrain movement
+# i, personally, would have ruled that trueblade and yasha had better terrain movement before, so now i'm codifying it into the ability
++ [+] Vanguard and Radiant now have their Second Wind HP restore over time
+- [-] Spellsword line debuff given turn limit, and does not activate against unit that inflicted them
+```
+
+## Axes
+```diff
+Brigand line
++ [+] Crit scaling increased
++ [+] May now Canter after landing a critical hit
++ [+] Ravager and Ogre have Critical Multiplier +1x
+
++ [+] Fighter line now gives Atk and Hit bonuses when using Combat Arts
+# these two were falling behind a bit, so now they've got a little more
+
+Barbarian line
++ [+] Witch Doctor can choose their target while Berserked
+~ [/] Terror acts normally when under effects that affect their allegiance, rather than being immune
+```
+
+## Knives
+```diff
+Hitman line
++ [+] Hit/Crit scaling increased
++ [+] Now can give up debuffs for more Atk, Spd, and Crit
+
++ [+] Ninja line extra attack damage scaling increased
+```
+
+## Brawling
+```diff
++ [+] Higher level Boxer line grants unit an additional follow-up attack when 12 AS faster than the foe
+```
+
+## Fans
+```diff
++ [+] Higher level Way of Fire allows unit to use Fan combat arts with Spells and Spell combat arts with Fans
+# now it has a bit more of a connection to the rest of the weapon type
+```
+
+## Whips
+```diff
+Fixer line
+- [-] Debuff extension reduced, and debuff multiplier removed
++ [+] Now adds an additional scaling Hit/Crit/Avo/Dodge 
++ [+] Passive damage added to Fixer and adjusted
+
++ [+] Gymnast line can move and gains Canter after avoiding attacks
+
+- [-] Mastermind now has a maximum range
+```
+
+## Batons
+```diff
+! [R] Ensign line effect reworked
+! [R] Painter line completely overhauled; now based around buffs/debuffs and giving/removing elemental weaknesses
+! [R] Cheerer line overhauled; now grants the Dual Strike/Guard system
+```
+
+## Magic
+```diff
++ [+] Classes that grant spell uses grant more
+# Mage line, Forcewielder & Blademancer, Pupil line, Cleric line, Cardinal & Augur, Shaman line, Acolyte line
++ [+] Magic Range +1 cost: 4 pts → 3 pts
+```
+
+## Anima
+```diff
++ [+] Mage line grants more uses to the chosen spell, and reduces spell combat art uses earlier
+
+Pupil line
+- [-] Buff multiplier removed
+- [-] Support spell use increases removed
++ [+] Can add element and spell effect to attacks earlier
++ [+] Allows unit to treat elements as each other at higher tiers
++ [+] Grants extra spell uses along element lines
+
+~ [$] Fledgling's Flora renamed to Dryad's Branch
+```
+
+## Dark
+```diff
+- [-] Acolyte line debuff scaling decreased
+```
+
+## Movement
+```diff
++ [+] Tier 4 requirement reduced to S rank
+```
+
+## Armor
+```diff
++ [+] Wary Fighter requirement reduced to A rank
++ [+] Analytic cost reduced to 2pts
++ [+] Great Shield requirement reduced to S rank
+```
+
+## Riding
+```diff
++ [+] Outrider buffed
++ [+] Blazing Gallop requirement reduced to S rank and buffed
+```
+
+## Flying
+```diff
++ [+] Galeforce requirement reduced to S rank
+```
+
+## Stones
+```diff
++ [+] Integrated line's HP scaling increased
++ [+] Reactive line's Def/Res scaling increased
+- [-] Bane abilities moved to level 20 and 2 points as class options
+- [-] Determined Ingenuity removed as a class option
+- [-] Transformed Apotheosis removed as a class option
++ [+] Full Burst added as a class option
+```
+
+## Perform
+```diff
+- [-] Later tiers cost increased, now matching other class lines
+```
+
+## Tactics
+```diff
+Roamer Line
++ [+] Longstrider effect moved up 1 rank
++ [+] Mapper grants Mystic Resistance effect
++ [+] Navigator grants an extra Movement Art and grants Longstrider to allies
++ [+] Wayfarer grants Mystic Resistance to allies
+```
+
+## First Aid
+```diff
++ [+] Nurse line grants more stats on healing
+```
+
+## Brewing
+```diff
++ [+] Brewer line HP scaling increased
+```
+
+## Mercantile
+```diff
+~ [/] Adjusted wording on higher tiers of Trader line wrt Convoy Access effects
+
+Gambler line
++ [+] Gold gain added to tier 1 and increased per proc
+- [-] Gold gain may only succeed once per turn, but can still activate multiple times until it does
+# Went to the cheater to ask how to fix the slot machine
+```
+
+## Smithing
+```diff
++ [+] Smith tier 1 gets Quick Fix
+~ [/] Adjusted wording on higher tiers of Smith line wrt Quick Fix effects
+```
+
+## Spellcraft
+```diff
++ [+] Student line grants bonuses when using Tomes
+# more on Tomes later
+```
+
+
+# LINEAGES
+## Aquatic Laguz
+```diff
++ [+] Terrain penalties while transformed removed
+- [-] Stat bonuses slightly reduced
+```
+
+## Branded
+```diff
+! (!) Officially codified
+# people like them!
+```
+
+## Stonekin
+```diff
+! (!) Adds higher tiers
+```
+
+## Dragonkin
+```diff
+Dragon of Hope
++ [+] All tiers have no-condition healing, alongside the Lck% chance to heal more
+
+Dragon of Power
+- [-] Scales slower, and Effective Damage reduced
+
+Dragon of Wisdom
+~ [=] Now grants flat durability reduction, and other effects are more flexible
+
+Fleetfoot Beast
+~ [=] Now grants flat Canter with scaling minimum Canter range
++ [+] Now grants Mov scaling
++ [+] Highest tier grants more follow-ups based on difference between Mov stats
+
+Trickster Beast
+~ [=] Scales slower, but higher tiers more effective
+~ [$] Highest tier renamed to Esoteric Beast
+
+Warpath Beast
+~ [=] Starts weaker, but higher tiers more effective
+
+Angelic Kin
+! (!) Added
+# Stone effects activate anti-Dark element effects
+
+Woodland Kin
+! (!) Added
+# Stone effects put down natural terrain
+
+Shadowy Kin
+! (!) Added
+# Slap a seal on someone
+
+Iron-Forged
+! (!) Added
+# Enhance your Stones with your weapons
+
+Stone-Forged
+! (!) Added
+# Put yourself together for some more defenses
+
+Gem-Forged
+! (!) Added
+# Become an element
+
+Shifting One
+! (!) Added
+# get a laguz weapon, and copy stats of your allies
+
+Infernal One
+! (!) Added
+# Stone effects activate anti-Light effects
+
+Undead One
+! (!) Added
+# Allows unit to go under 0 HP and still survive
+```
+
+## Marked
+```diff
+! (!) Added
+# Branded for Stone units!
+```
+
+
+# WEAPONS
+## Whip
+```diff
+- [-] Rosebloom effect nerfed
+# maybe infinite immobilization is a little silly
+```
+
+## Tomes
+```diff
+! (!) Uses split between Tome Uses and Natural Uses
+# this lets spellcrafted tomes have more use, which lets spellcrafting tomes have more worth
+```
+
+## Fire
+```diff
+~ [$] Spell names rearranged: Fire → Combust → Eruption → Bolganone → Ragnarok
+! (!) Epicenter replaced with Temper Flare
+Tiamat
++ [+] Mt increased drastically 
+- [-] Crit reduced
+- [-] No longer strikes multiple times
++ [+] Adds extra AOE damage
+# before it was, uh. You know.
+```
+
+## Thunder
+```diff
+~ [$] Spell names rearranged: Thunder → Storm → Blue Bolt → Thoron → Mjölnir
++ [+] Voltorn effect buffed
+```
+
+## Wind
+```diff
+~ [$] Spell names rearranged: Wind → Tempest → Whirlwind → Tornado → Hræsvelgr
+```
+
+## Ice
+```diff
+~ [$] Spell names rearranged: Ice → Glaciate → Blizzard → Snowscape → Fimbulvetr
++ [+] Boreas effect buffed
+```
+
+## Earth
+```diff
+~ [$] Spell names rearranged: Quake → Spire → Earthshatter → Gaia → Gnipahellir
++ [+] Zagan effect buffed
+Sinkhole
++ [+] Moved to B rank
++ [+] Natural uses increased
+Rototiller
+- [-] Moved to A rank
+- [-] AOE reduced to 2
+- [-] Natural uses reduced
+```
+
+## Neutral
+```diff
++ [+] Ulysses uses and effect buffed
++ [+] Unlock uses buffed
+```
+
+## Light
+```diff
+- [-] Lay on Hands uses and effect nerfed
+# less uses are gained from use up abilities
+```
+
+## Dark
+```diff
++ [+] Haures Mt and Crit buffed
+```
+
+## Hybrid
+```diff
+! (!) Imperial Iceberg replaced with Justice Blizzard
+~ [=] Starlight now specifies prepared spells
+```
+
+
+# COMBAT ARTS
+> Assume that most combat arts were given stat buffs. Stat nerfs will be noted, however.
+## Swords
+```diff
+C Rank
+- [-] Finesse Blade costs more uses
++ [+] Sword Dance moved to C
+- [-] Reckless Charge removed
+
+A Rank
++ [+] Frostcalibur always strikes twice
+- [-] Ground Beat nerfed
++ [+] Hexblade effect buffed
++ [+] Mist Finer moved to A
+! (!) Mordschlag added
+# welcome back! debuffs foe when doing effective damage
+! [R] Tigerstance renamed to White Tiger and reworked
+# now deals light magic damage, and can scale its damage over time
+# also hi bai hu!
+
+S Rank
+- [-] Astral Blade nerfed
+! [R] Scarlet Moon reworked
+# no longer deals extra crit damage at base, but scales crit multiplier over time. also deals neutral anima magic damage
+! (!) Starfall Rondo added
+
+OV Arts
+! [R] Afterglow Smasher replaced with Million Flash
+# deals 6 attacks, but not effective against mounted foes. deals mag finesse damage. inflicts crit mult down, but deals aoe on critical hits
++ [+] Sword of Valor buffed
+! [R] Joker Trick stats rebalanced and effect nerfed
+! (!) Phantom Resonance added
+# another ranged magic art that gains the Falling Star effect against magic foes. also takes power from nearby magic allies.
+```
+
+## Lances
+```diff
+C Rank
+~~~
+Accelerating Jab
++ [+] Withdrawal Strike combined into this Combat Art
++ [+] Moved to C
++ [+] Effect buffed
+~~~
+! (!) Arvess and Corrupted Spears added
+# different kinds of ranged combat arts
+~ [/] Spiral Skewer made Neutral Anima and TRUE damage type
+- [-] Vengeance removed
+
+A Rank
+! (!) Frozen Lance and Dragonhaze combined into Azure Dragon and given a new effect
+! (!) Brightsplitter and Pincushion added
+- [-] Sunlight Spear removed
+
+S Rank
+! (!) Pressure Pointer and Violence Machine added
+- [-] Rend Heaven removed
+
+OV Arts
++ [+] Blackout Eclipse stats and effect buffed
++ [+] Heaven or Hell stats and effect buffed
+! (!) Supreme Battalion added
+! [R] Valkyrie's Ascencion reworked and renamed to New Moon Lotus
+```
+
+## Axes
+```diff
+Auto
+- [-] Smash Hit/Crit nerfed
+- [-] Helm Splitter Mt nerfed
+
+C Rank
+- [-] Aqua Impact removed
++ [+] Armored Strike moved to C and effect buffed
+~ [/] Great Divide renamed to Berg Break- made an Ice magic attack, and stats adjusted
+! (!) Soul Buster added
+
+A Rank
++ [+] Exhaustive Strike effect buffed
+~ [=] Energy Destruction effect adjusted
++ [+] Lightning Axe effect buffed
++ [+] Sickle Moon effect buffed
+~~~
+Lava Axe → Stone Axe
+~ [/] Changed to Earth damage and Flip damage type; stats adjusted
+- [-] Moved to A
++ [+] Creates Stone Shards terrain
+~~~
+
+S Rank
++ [+] Burning Blood effect buffed
+! (!) Mind Breaker added
+
+OV Arts
++ [+] Hatchet Man stats buffed
++ [+] Vesuvius now gains Might on every use
+! (!) Tidal Break and Crown of Madness added
+! [R] Hell Wheel moved to Hybrid
+```
+
+## Bows
+```diff
+Auto
++ [+] Take Aim now grants Range
+
+C Rank
+~ [/] Aurora Bolt now deals Light damage
+~ [/] Spirit Slayer changed to Neutral Anima magic damage
++ [+] Trick Shot now can apply multiple effects
+
+A Rank
+- [-] Encloser removed
+! [+] Ghost Sniper added
++ [+] Red Hot Blaze effect buffed
+~~~
+Metal Blast
+~ [/] Changed to Earth damage and Flip damage type
++ [+] Effect buffed
+~~~
+
+S Rank
++ [+] Hunter's Volley effect buffed
+! [R] Sacred Cannon moved to S and stats rebalanced
++ [+] Sherwood Shadow can now steal on KO
+~~~
+Marauder's Cannon
++ [+] AOE increased
++ [+] Now sets Smoke terrain
+~~~
+
+OV Arts
+! (!) Astra Storm added
+! [R] Fallen Star replaced with Frontier Legend
+! (!) Maximum Draw added
++ [+] Meteorain effect buffed
+```
+
+## Knives
+```diff
+C Rank
++ [+] Fake Out effect buffed
++ [+] Hail Mary moved to C
+~ [/] Particle Sword changed to magic damage
+! (!) Gemini Loop added
+
+A Rank
+- [-] Null Slash and Triple Strike removed
+~ [/] Alpha Blade moved to A and stats rebalanced
++ [+] Bane of Whispers moved to A
+! [R] Blue Days Pierce moved to A and reworked
++ [+] Carmilla moved to A
+! [/] Parasite → Magpie moved to A and effect buffed
+! [R] Shine Lunge and Dark Flourish combined into Shadowflash
+
+S Rank
+! [R] Cross Impact moved to S and reworked
++ [+] Moonlit Hunter effect buffed
+! (!) Engrave and Napalm Knife added
+~~~
+Shadow Art
+- [-] Moved to S
+~ [/] Now deals magic damage
++ [+] Effect buffed
+~~~
+
+OV Arts
+! (!) Supersonic Shakedown added
+~ [R] Reach the Abyss reworked
+~ [R] Blade Drive → Zansei Rouga reworked
+! (!) Deadly Divide added
+```
+
+## Brawling
+```diff
+C Rank
+~ [/] Particle Sword changed to Light magic damage
+
+A Rank
+- [-] Pile Bunker removed
+! (!) Scattered Frost added
+~~~
+Mighty Blow
+~ [/] Now deals magic damage
++ [+] Effect buffed
+~~~
+
+S Rank
++ [+] Megaton Slam changed to Earth damage and effect buffed
+! (!) Turn-Around Punch added
+
+OV Arts
+- [-] Eviscerate removed
+! [R] Vulcan Blast → Pale Rider effect reworked
+! (!) Eternal Burst added
+! (!) Gigaton Gunner added
+! [R] Orichalcum Crash effect reworked
+```
+
+## Fans (WIP)
+```diff
+! [R] Reprisal Step reworked
+```
+
+## Whips (WIP)
+```diff
+
+Storm Spin
+
+```
+
+## Movement
+```diff
++ [+] Heavy Press / Momentum / Shadow Wings changed to use the range of their base weapon
++ [+] Heavy Press / Momentum take less uses
+- [-] Shadow Wings takes more uses
+```
+
+## Transform
+```diff
+~ [$] Bleakwind renamed to Falcon Dive
+```
+
+
+# ARMOR
+## General
+```diff
+! [R] Scaling adjusted
+  # now have 6 tiers each, similar to standard weapons
+  # Tower Shield & Armor accessories now share armor rank requirements
+  # Stat & effect adjustments made to each kind of armor accessory
+```
+
+## Headwear
+```diff
+! (!) Circlets added
+# gives less prt/rsl than helmets, but increases Hit and unit's min hit rate
+```
+
+## Plate
+```diff
++ [+] Price reduced
+! (!) Vests added
+# gives less prt/rsl than plates, but increases Avo and foe's follow-up threshold
+```
+
+## Channel
+```diff
+~ [/] Channel Land line Prt/Rsl reduced, but grants Con
+
+
+# ACCESSORIES
+## Magicite
+```diff
+~ [/] Soil Magicite line negative Wt moved into Con bonus
+```
+
+## Ring
+```diffs
+! (!) Dodge Ring added
+# yeah. it's dogshit. what of it?
+! (!) Body Ring and Hardy Bands added
+# rings that give passive Con
+! (!) Rainbow Ring and Moonstone Ring added
+# ring for an omniboost
+```
+
+## Books
+```diff
++ [+] Prices reduced
+! [R] Grimoires now allow unit to equip a spell of the matching element as a Natural Weapon
+```
+
+
+# GEMS
+## Attribute
+```diff
++ [+] Higher tiers of Str/Mag/Spd/Def/Res/Con increased
++ [+] Presicion Up II through IV buffed
+```
+
+## Attack Modifier
+```diff
+! [R] Hunter gems expanded in ranks and rebalanced
++ [+] Double Attack IV & V activation rate buffed
+! [R] Arts/Critical Heal gems now recover HP proportional to damage dealt
++ [+] Quickened Pulse IV through VI activation rate buffed
+```
+
+## (NEW!) Status Attack
+```diff
+! (!) Created; several gems moved from Attack Modifier to here
+```
+
+## Support
+```diff
+! [R] Affinity gems reworked; now grant extra support points 
+! (!) Affinity Bubble added
+```
+
+## Defense
+```diff
+! [R] Guard gems expanded in ranks and rebalanced
++ [+] Unbeatable IV & V activation rate buffed
++ [+] Pulse Smoke IV & V activation rate buffed
+```
+
+## (NEW!) Status Resist
+```diff
+! (!) Created; several gems moved from Defense to here
+```
+
+
+# SUMMONS
+## General
+```diff
+! [R] Con growth given to most summons
+# since it's something that can grow, most summons should grow it
++ [+] Summon uses increased
+```
+
+## Anima
+```diff
+! [R] Flare/Bolt/Wind/Ice/Earth consolidated into Elemental
+# essentially, Elementals are the old Wisps, but a bit weaker and can't fly.
+
+Wisp
+~ [/] D rank spells → 2 B rank of choice
+~ [/] [Element Focus] → B rank anima ability of choice
+! (!) Allies can move through the wisp and absorb them to gain the spells and ability
+
+Drake
++ [+] Great Fang → Master Fang
++ [+] B rank spells → A rank spells
++ [+] Neutral added
+```
+
+## Light
+```diff
+Valkyrie
++ [+] Croseus added
+~ [/] Destrier → Unicorn Overlord
+~ [/] Saint's Guard → Proof of Piety
++ [+] Cavalry Effect Null → Grani's Shield
+```
+
+## Dark
+```diff
++ [+] Skull gained Heartseeker
++ [+] Devil gains option of other B rank Demonite Recoil weapons
++ [+] Revenant Crush Claw → Great Crush Claw
+- [-] Mogall Drain Essence → Viral Vector
++ [+] Gargoyle Silver weapons → Gilded weapons
+
+Necrodragon 
++ [+] Lck Base buffed to 5
++ [+] HP Growth buffed to 300%
++ [+] Lck Growth buffed to 20%
++ [+] Master Fang → Prime Fang
++ [+] Heartseeker → Sickening Aura + Venin Blood
++ [+] Poison immunity removed
+# yes, that is a buff. to lower the facetiousness, now it can buff its defenses when it poisons itself
+```
+
+## Flying
+```diff
+~ [/] Griffon Defiant Mov → Iote's Shield
+~ [/] Malig Mystic Down → Meteor Dive
+# Meteor Dive fits better into Malig's more glass cannon nature in SP
+```
+
+
+# TERRAIN (WIP)
+## General
+```diff
+! (!) Mov Needed noted on the table
+```
+Natural
+```diff
+```
+
+STATUSES (WIP)
+
+
+
+# CONSUMABLES
+## Tonics
+```diff
++ [+] (EX) Rainbow Tonic buffed
+```
+
+## Special
+```diff
+~ [/] Limit Breaker wording adjusted
+```
+
+
+IN DEVELOPMENT
+- more S rank abilities for life skills, as stated before- tactics, smithing, and spellcraft remain. i have vague concepts of what they could do, but they're still incomplete ideas.
+- combat art revitalization, similar to DX. i've started on this already, but it may be a bit.
+- other things that you may or may not know...
