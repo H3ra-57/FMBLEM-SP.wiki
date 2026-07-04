@@ -148,12 +148,13 @@ Sly Maneuver
 
 ## Baton
 ```diff
+- [-] Rainbow World removed
 + [+] Radiant Cheer buffed slightly
 + [+] Rousing Form adjusted and buffed
 # grants allies more stats, and grants the user a lot more stats
 ! [R] Blue Skies reworked
 # now uses ally stats rather than foe stats, playing more into baton's niche of chillin out with your homies.
-! [R] Rainbow World replaced with Reactive Reach
+! (!) Reactive Reach added
 ! [R] Baton Pass reworked
 ```
 
