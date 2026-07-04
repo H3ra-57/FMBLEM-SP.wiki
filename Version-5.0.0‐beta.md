@@ -184,6 +184,11 @@ Sly Maneuver
 ~ [/] Bull Rush no longer requires Armor, but effect nerfed
 ```
 
+## Riding
+```diff
++ [+] Verdant Wind stat gain: Atk/AS +5 per ally for self, Atk/AS +5 to ally → Atk/AS +5 and Hit/Crit/Avo/Dodge +10 per ally for self, Atk/AS +10 and Hit/Crit/Avo/Dodge +20 to ally
+```
+
 ## Flying
 ```diff
 - [-] Aerobatics Avo/Dodge gain: +20 → +15
@@ -209,7 +214,7 @@ Sly Maneuver
 ## Stone (WIP)
 ```diff
 + [+] Stone Preservation now guarantees durability preservation when spending more than one
-! (!) _ x5 added at D rank
+! (!) Spectral Wings, Pack Tactics, _, Genetic Algorithm, and _ added at D rank
 ~ [/] Arcane Titan now increases Prt/Rsl instead of Atk
 ! (!) Lucky Blow added at C rank
 - [-] Stonebound Rage moved to C rank
@@ -217,16 +222,21 @@ Sly Maneuver
 - [-] Monsterbane made exclusive to Monsterkin
 + [+] Audacious/Furtive Blessing renamed to Audacious/Furtive Force and buffed
 + [+] Wish of Preservation buffed
-! (!) _ x5 added at B rank
+! (!) Dragonskin, Glare, Charming Gaze, Durable Frame, and _ added at B rank
 ~ [/] Mystic Armory grants 3 weapons for Ancient Power and replaces Ancient Power, but only allows unit to use Combat Arts of that type with Stones
 + [+] Artificed Zenith moved to A rank
 + [+] Bared Fangs damage bonus: 150% → 200%
 + [+] Gem of Temperance folded into Gem of Fortitude
 + [+] Gem of Justice buffed
 + [+] Gem of Prudence buffed
-! (!) Gem of _ x5 added at A rank
+! (!) Gem of Vainglory, Gem of _, Gem of Delusion, Gem of _, and Gem of Terror added at A rank
+! (!) _ x3 added
+! (!) Swift Steps, _, and _ added
+! (!) _, Feywild, and _ added
+! (!) Synchronize, _, and Prism added
+! (!) Shapeshift, _, and Fade to Black added
 + [+] Transformed Apotheosis buffed
-! (!) _ x3 added at S rank
+! (!) Named Command, Echo System, and _ added at S rank
 ```
 
 ## Leadership
