@@ -156,6 +156,7 @@ Sly Maneuver
 # now uses ally stats rather than foe stats, playing more into baton's niche of chillin out with your homies.
 ! (!) Reactive Reach added
 ! [R] Baton Pass reworked
+# now lets you copy the action type of a nearby ally
 ```
 
 ## Anima
@@ -201,7 +202,7 @@ Sly Maneuver
 + [+] Hidden Arsenal now grants two more Natural Branch weapon types
 + [+] Stake Your Pride now grants stat boosts when equipped, and allows the Natural Branch weapon to grant Laguz Gauge
 # now you have a bit more of a choice of whether you want to branch (heh) out into other weapon types or focus on the one
-+ [+] Laguz Effect Null renamed to Soan's Shield and buffed
++ [+] Laguz Effect Null → Soan's Shield buffed
 + [+] Stampede no longer requires transforming, and has a similar clause to Blow abilities
 # moving in a straight line is a rough condition, so now you don't have to wait to be transformed too. and now it also supports you if you're going on a rampage! bull barbarians about to go crazy
 - [-] Clan's Prime nerfed, but level requirement removed
@@ -214,27 +215,27 @@ Sly Maneuver
 ## Stone (WIP)
 ```diff
 + [+] Stone Preservation now guarantees durability preservation when spending more than one
-! (!) Spectral Wings, Pack Tactics, _, Genetic Algorithm, and _ added at D rank
+! (!) Spectral Wings, Pack Tactics, _, Genetic Algorithm, and Terrify added at D rank
 ~ [/] Arcane Titan now increases Prt/Rsl instead of Atk
 ! (!) Lucky Blow added at C rank
 - [-] Stonebound Rage moved to C rank
 ! (!) Arcanabane and Armorbane added at C rank
 - [-] Monsterbane made exclusive to Monsterkin
-+ [+] Audacious/Furtive Blessing renamed to Audacious/Furtive Force and buffed
++ [+] Audacious/Furtive Blessing → Audacious/Furtive Force buffed
 + [+] Wish of Preservation buffed
-! (!) Dragonskin, Glare, Charming Gaze, Durable Frame, and _ added at B rank
+! (!) Dragonskin, Glare, Charming Gaze, Durable Frame, and Blight Strike added at B rank
 ~ [/] Mystic Armory grants 3 weapons for Ancient Power and replaces Ancient Power, but only allows unit to use Combat Arts of that type with Stones
 + [+] Artificed Zenith moved to A rank
 + [+] Bared Fangs damage bonus: 150% → 200%
 + [+] Gem of Temperance folded into Gem of Fortitude
 + [+] Gem of Justice buffed
 + [+] Gem of Prudence buffed
-! (!) Gem of Vainglory, Gem of _, Gem of Delusion, Gem of _, and Gem of Terror added at A rank
+! (!) Gem of Vainglory, Gem of Fury, Gem of Delusion, Gem of Error, and Gem of Terror added at A rank
 ! (!) _ x3 added
 ! (!) Swift Steps, _, and _ added
-! (!) _, Feywild, and _ added
-! (!) Synchronize, _, and Prism added
-! (!) Shapeshift, _, and Fade to Black added
+! (!) Deification, Feywild, and Shadowmoor added
+! (!) Synchronize, Self-Forge, and Prism added
+! (!) Shapeshift, Corruption, and Fade to Black added
 + [+] Transformed Apotheosis buffed
 ! (!) Named Command, Echo System, and _ added at S rank
 ```
@@ -344,7 +345,10 @@ Fixer line
 ## Batons
 ```diff
 ! [R] Ensign line effect reworked
+# gives you a flat boost, and has you choose specific allies; now also lets those allies act as if they are close to you; and even gives adjacent allies your parasol effects
+
 ! [R] Painter line completely overhauled; now based around buffs/debuffs and giving/removing elemental weaknesses
+
 ! [R] Cheerer line overhauled; now grants the Dual Strike/Guard system
 ```
 
@@ -634,7 +638,7 @@ A Rank
 + [+] Mist Finer moved to A
 ! (!) Mordschlag added
 # welcome back! debuffs foe when doing effective damage
-! [R] Tigerstance renamed to White Tiger and reworked
+! [R] Tigerstance → White Tiger and reworked
 # now deals light magic damage, and can scale its damage over time
 # also hi bai hu!
 
@@ -680,7 +684,8 @@ OV Arts
 + [+] Blackout Eclipse stats and effect buffed
 + [+] Heaven or Hell stats and effect buffed
 ! (!) Supreme Battalion added
-! [R] Valkyrie's Ascencion reworked and renamed to New Moon Lotus
+! [R] Valkyrie's Ascencion → New Moon Lotus reworked
+
 ```
 
 ## Axes
@@ -692,7 +697,7 @@ Auto
 C Rank
 - [-] Aqua Impact removed
 + [+] Armored Strike moved to C and effect buffed
-~ [/] Great Divide renamed to Berg Break- made an Ice magic attack, and stats adjusted
+~ [/] Great Divide → Berg Break made an Ice magic attack, and stats adjusted
 ! (!) Soul Buster added
 
 A Rank
