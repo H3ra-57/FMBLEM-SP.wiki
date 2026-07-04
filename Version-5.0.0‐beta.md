@@ -139,6 +139,13 @@ Sly Maneuver
 + [+] Got the Guts HP threshold: 50% → 33%
 ```
 
+## Whip
+```diff
+- [-] Finisher removed
+# didn't really like it that much
+! (!) Outbreak added
+```
+
 ## Baton
 ```diff
 + [+] Radiant Cheer buffed slightly
@@ -882,6 +889,10 @@ Storm Spin
 
 ## Attack Modifier
 ```diff
+~ [/] Thunder Attack/Damage Up made with Black Sand Steel
+! (!) Ether Attack/Damage Up added
+# These are for Neutral Anima!
+
 ! [R] Hunter gems expanded in ranks and rebalanced
 + [+] Double Attack IV & V activation rate buffed
 ! [R] Arts/Critical Heal gems now recover HP proportional to damage dealt
@@ -901,6 +912,8 @@ Storm Spin
 
 ## Defense
 ```diff
+~ [/] Thunder Resist made with Black Sand Steel
+! (!) Ether Resist added
 ! [R] Guard gems expanded in ranks and rebalanced
 + [+] Unbeatable IV & V activation rate buffed
 + [+] Pulse Smoke IV & V activation rate buffed
