@@ -172,7 +172,7 @@ Sly Maneuver
 A Thousand Cuts
 ! [R] Fully reworked, now makes extra attacks brave while reducing damage of both to 75% of what they would be normally
 
-! (!) Mirage Strike added
+! (!) Mirage Point added
 ```
 
 ## Fan
