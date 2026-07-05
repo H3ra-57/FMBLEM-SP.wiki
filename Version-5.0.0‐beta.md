@@ -402,6 +402,8 @@ Fixer line
 ! [R] Painter line completely overhauled; now based around buffs/debuffs and giving/removing elemental weaknesses
 
 ! [R] Cheerer line overhauled; now grants the Dual Strike/Guard system
+
++ [+] Pawn line given Gambit Range/AOE scaling
 ```
 
 ## Magic
