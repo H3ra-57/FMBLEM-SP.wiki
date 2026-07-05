@@ -125,12 +125,54 @@
 ```
 
 ## Knife
+> Had an epiphany one night where i was like "Wow. I really don't like a lot of the SP knife abilities." So it's time to tweak them! Adds more extra attack and debuff synergies, since hitman and ninja play into those a bit more now.
 ```diff
+It's a Living 
++ [+] moved to D rank
++ [+] EXP/SXP gain: 5 SXP → 10 EXP/SXP
+
+Cloak and Dagger
++ [+] Moved to C rank
+- [-] Atk +5, Crit/Avo +20 → Atk +4, Crit/Avo +15
+
++ [+] Deflecting Volley now grants Avo/Dodge +15
+
+Easy Mark
+- [-] Moved to C rank
++ [+] Atk +3 → Atk +4, Hit +20
+
++ [+] Eye for an Eye now adds unit's current debuffs/negative statuses to their attacks
+
+Mug
++ [+] Moved to C rank
++ [+] AS -5 → AS -5, Hit -15
+
+Precise Cut
+- [-] Removed
+
+Distraction
++ [+] Moved to B rank
+! [R] Now debuffs foe whenever unit avoids an attack
+
+Lightweight
++ [+] Spd +3 → Spd +5
+~ [/] Now requires unit's combined inventory weight to not exceed unit's Con, rather than having a strict inventory limit
+
+Silencer
+~ [/] Range limit replaced by not allowing unit to use range bonuses
+
 Sly Maneuver
-- [-] no longer grants a free attack
+- [-] Moved to B rank
+- [-] Free attack removed
 + [+] grants stat bonuses when inventory changes
-+ [+] grants a free consumable use once per turn
++ [+] Now grants extra attack at the end of next combat when weapon enters inventory at 33% damage
 # whatthefuckwasieventhinking.gif
+# Hopefully this new rework should keep it worthwhile now
+
+A Thousand Cuts
+! [R] Fully reworked, now makes extra attacks brave while reducing damage of both to 75% of what they would be normally
+
+! (!) Mirage Strike added
 ```
 
 ## Fan
@@ -147,6 +189,7 @@ Sly Maneuver
 ```
 
 ## Baton
+> time for your regularly scheduled baton changes!
 ```diff
 - [-] Rainbow World removed
 + [+] Radiant Cheer buffed slightly
