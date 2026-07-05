@@ -231,11 +231,13 @@ Sly Maneuver
 + [+] Gem of Justice buffed
 + [+] Gem of Prudence buffed
 ! (!) Gem of Vainglory, Gem of Fury, Gem of Delusion, Gem of Error, and Gem of Terror added at A rank
-! (!) _ x3 added
-! (!) Swift Steps, _, and _ added
-! (!) Deification, Feywild, and Shadowmoor added
-! (!) Synchronize, Self-Forge, and Prism added
-! (!) Shapeshift, Corruption, and Fade to Black added
+! (!) Beacon of Hope reimplemented and reworked
+# now works similar to Martial Artist and DX's Priest
+! (!) _ and _ added at A rank
+! (!) Swift Steps, _, and _ added at A rank
+! (!) Deification, Feywild, and Shadowmoor added at A rank
+! (!) Synchronize, Self-Forge, and Prism added at A rank
+! (!) Shapeshift, Corruption, and Fade to Black added at A rank
 + [+] Transformed Apotheosis buffed
 ! (!) Named Command, Echo System, and _ added at S rank
 ```
@@ -321,6 +323,13 @@ Hitman line
 
 ## Brawling
 ```diff
++ [+] Martial Artist line's HP cost reduction on Combat Arts moved earlier and given increasing benefits at later tiers
+
+Monk line
++ [+] Recovery boost scaling and base value increased
+! [R] Now requires HP recovery to be redirected from themselves to heal an ally, but can heal allies for more
++ [+] Higher tiers allow unit to heal more allies in a larger range
+
 + [+] Higher level Boxer line grants unit an additional follow-up attack when 12 AS faster than the foe
 ```
 
