@@ -532,14 +532,24 @@ Gambler line
 
 ## Dragonkin
 ```diff
+- [-] Given Thunder weakness
+
 Dragon of Hope
-+ [+] All tiers have no-condition healing, alongside the Lck% chance to heal more
+- [-] % chance to heal reduced
+- [-] Lower tiers require initiation to activate
++ [+] All tiers have no-condition healing
++ [+] Higher tiers can heal more allies
 
 Dragon of Power
 - [-] Scales slower, and Effective Damage reduced
 
 Dragon of Wisdom
 ~ [=] Now grants flat durability reduction, and other effects are more flexible
+```
+
+## Beastkin
+```diff
+- [-] Fire weakness added
 
 Fleetfoot Beast
 ~ [=] Now grants flat Canter with scaling minimum Canter range
@@ -552,7 +562,10 @@ Trickster Beast
 
 Warpath Beast
 ~ [=] Starts weaker, but higher tiers more effective
+```
 
+## (NEW!) Faekin
+```diff
 Angelic Kin
 ! (!) Added
 # Stone effects activate anti-Dark element effects
@@ -564,7 +577,10 @@ Woodland Kin
 Shadowy Kin
 ! (!) Added
 # Slap a seal on someone
+```
 
+## (NEW!) Constructkin
+```diff
 Iron-Forged
 ! (!) Added
 # Enhance your Stones with your weapons
@@ -576,7 +592,10 @@ Stone-Forged
 Gem-Forged
 ! (!) Added
 # Become an element
+```
 
+## (NEW!) Monsterkin
+```diff
 Shifting One
 ! (!) Added
 # get a laguz weapon, and copy stats of your allies
