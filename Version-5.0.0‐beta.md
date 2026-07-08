@@ -258,7 +258,7 @@ A Thousand Cuts
 ## Stone (WIP)
 ```diff
 + [+] Stone Preservation now guarantees durability preservation when spending more than one
-! (!) Spectral Wings, Pack Tactics, _, Genetic Algorithm, and Terrify added at D rank
+! (!) Spectral Wings, Pack Tactics, Twinkle Toes, Genetic Algorithm, and Terrify added at D rank
 ~ [/] Arcane Titan now increases Prt/Rsl instead of Atk
 ! (!) Lucky Blow added at C rank
 - [-] Stonebound Rage moved to C rank
@@ -273,16 +273,16 @@ A Thousand Cuts
 + [+] Gem of Temperance folded into Gem of Fortitude
 + [+] Gem of Justice buffed
 + [+] Gem of Prudence buffed
-! (!) Gem of Vainglory, Gem of Fury, Gem of Delusion, Gem of Error, and Gem of Terror added at A rank
+! (!) Gem of Vainglory, Gem of Fury, Gem of Delusion, Gem of Modification, and Gem of Terror added at A rank
 ! (!) Beacon of Hope reimplemented and reworked
 # now works similar to Martial Artist and DX's Priest
-! (!) _ and _ added at A rank
-! (!) Swift Steps, _, and _ added at A rank
+! (!) Overwhelming and Power Spot added at A rank
+! (!) Swift Steps, Spirit of Deceit, and Pack Leader added at A rank
 ! (!) Deification, Feywild, and Shadowmoor added at A rank
 ! (!) Synchronize, Self-Forge, and Prism added at A rank
 ! (!) Shapeshift, Corruption, and Fade to Black added at A rank
 + [+] Transformed Apotheosis buffed
-! (!) Named Command, Echo System, and _ added at S rank
+! (!) Named Command, Echo System, and Shadow Tag added at S rank
 ```
 
 ## Leadership
