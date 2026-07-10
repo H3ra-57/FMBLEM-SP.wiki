@@ -122,6 +122,8 @@
 ## Axe
 ```diff
 + [+] Heavy Specialist stat bonuses: AS +5 → AS +5, Hit/Avo/Dodge +25
++ [+] Brutal Strike now gives bonuses when initiating combat instead of needing advantage
+# it can still be activated via being berserked
 ```
 
 ## Knife
@@ -362,6 +364,7 @@ Brigand line
 # these two were falling behind a bit, so now they've got a little more
 
 Barbarian line
++ [+] Now gains stat bonuses just when initiating combat, rather than needing to give advantage on rolls
 + [+] Witch Doctor can choose their target while Berserked
 ~ [/] Terror acts normally when under effects that affect their allegiance, rather than being immune
 ```
@@ -629,6 +632,33 @@ Undead One
 
 
 # WEAPONS
+## General
+```diff
+~ [$] Wordings on several weapons made more consistent with other parts of the sheet
+```
+
+## Elemental Swords/Lances/Axes/Blades
+```diff
++ [+] Earth weapons given explicit effectiveness against Insects
+- [-] Explicit effectiveness against mount types removed
+```
+
+## Reavers
+```diff
+! [R] Now give Atk/Prt/Rsl +2 and Hit/Avo +20 against respective weapon type instead of advantage/disadvantage
+```
+
+## Lance
+```diff
++ [+] Longspear now forgeable from Short Spear
++ [+] Bold Naginata/+ Mt buffed
+```
+
+## Axe
+```diff
++ [+] Swordslayer/+ conditional Hit/Avo bonus: +30/+50 → +50/+75
+```
+
 ## Whip
 ```diff
 - [-] Rosebloom effect nerfed
@@ -704,6 +734,72 @@ Rototiller
 ```diff
 ! (!) Imperial Iceberg replaced with Justice Blizzard
 ~ [=] Starlight now specifies prepared spells
+```
+
+## (NEW!) Stones
+```diff
+~ [=] Dragonstone/Beaststone and Leviathanstone/Beastrune Mt/Hit/Crit/Wt normalized
+! (!) Faestone/Constructstone/Monsterstone and Seeliestone/Golemstone/Monsterrune added
++ [+] Ministone/+ Mov penalty removed
+```
+
+
+# ARMOR
+## General
+```diff
+! [R] Scaling adjusted
+  # now have 6 tiers each, similar to standard weapons
+  # Tower Shield & Armor accessories now share armor rank requirements
+  # Stat & effect adjustments made to each kind of armor accessory
+```
+
+## Headwear
+```diff
+! (!) Circlets added
+# gives less prt/rsl than helmets, but increases Hit and unit's min hit rate
+```
+
+## Plate
+```diff
++ [+] Price reduced
+! (!) Vests added
+# gives less prt/rsl than plates, but increases Avo and foe's follow-up threshold
+```
+
+## Channel
+```diff
+~ [/] Channel Land line Prt/Rsl reduced, but grants Con
+```
+
+# ACCESSORIES
+## Magicite
+```diff
+! [R] Now add element to an unelemented attack
+# I think some people were treating this like fact already, and it's cool
+~ [/] Soil Magicite line negative Wt moved into Con bonus
+```
+
+## Ring
+```diffs
+! (!) Dodge Ring added
+# yeah. it's dogshit. what of it?
+! (!) Body Ring and Hardy Bands added
+# rings that give passive Con
+! (!) Rainbow Ring and Moonstone Ring added
+# ring for an omniboost
+```
+
+## Books
+```diff
++ [+] Prices reduced
+! [R] Grimoires now allow unit to equip a spell of the matching element as a Natural Weapon
+```
+
+## (NEW!) Stones
+```diff
+~ [=] Dragonstone/Beaststone and Leviathanstone/Beastrune Wt normalized
+! (!) Faestone/Constructstone/Monsterstone and Seeliestone/Golemstone/Monsterrune added
++ [+] Ministone/+ Mov penalty removed
 ```
 
 
@@ -990,56 +1086,6 @@ OV Arts
 ```
 
 
-# ARMOR
-## General
-```diff
-! [R] Scaling adjusted
-  # now have 6 tiers each, similar to standard weapons
-  # Tower Shield & Armor accessories now share armor rank requirements
-  # Stat & effect adjustments made to each kind of armor accessory
-```
-
-## Headwear
-```diff
-! (!) Circlets added
-# gives less prt/rsl than helmets, but increases Hit and unit's min hit rate
-```
-
-## Plate
-```diff
-+ [+] Price reduced
-! (!) Vests added
-# gives less prt/rsl than plates, but increases Avo and foe's follow-up threshold
-```
-
-## Channel
-```diff
-~ [/] Channel Land line Prt/Rsl reduced, but grants Con
-```
-
-# ACCESSORIES
-## Magicite
-```diff
-~ [/] Soil Magicite line negative Wt moved into Con bonus
-```
-
-## Ring
-```diffs
-! (!) Dodge Ring added
-# yeah. it's dogshit. what of it?
-! (!) Body Ring and Hardy Bands added
-# rings that give passive Con
-! (!) Rainbow Ring and Moonstone Ring added
-# ring for an omniboost
-```
-
-## Books
-```diff
-+ [+] Prices reduced
-! [R] Grimoires now allow unit to equip a spell of the matching element as a Natural Weapon
-```
-
-
 # GEMS
 ## Attribute
 ```diff
@@ -1171,5 +1217,5 @@ STATUSES (WIP)
 
 IN DEVELOPMENT
 - more S rank abilities for life skills, as stated before- tactics, smithing, and spellcraft remain. i have vague concepts of what they could do, but they're still incomplete ideas.
-- combat art revitalization, similar to DX. i've started on this already, but it may be a bit.
+- combat art revitalization, similar to DX. i've started on this already, but it may take a bit.
 - other things that you may or may not know...
