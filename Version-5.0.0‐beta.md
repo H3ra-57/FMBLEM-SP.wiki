@@ -177,15 +177,26 @@ A Thousand Cuts
 
 ## Fan
 ```diff
++ [+] Steady Advance now grants Avo
 + [+] Biting Back Atk scaling increased, and now scales Avo/Dodge as well
 + [+] Got the Guts HP threshold: 50% → 33%
 ```
 
 ## Whip
 ```diff
+~ [/] Neutralize penalties: Atk -3 → Atk/Prt/Rsl/AS -2
++ [+] Tough Love damage to allies: 25% → 10%
+
+Wicked Blow
++ [+] Stat bonus: Atk/Prt/Rsl +5 → Atk/Prt/Rsl/AS +6
++ [+] Now strikes first when foe has a debuff/negative status
++ [+] Blow clause added- lasts until the end of next turn if unit defeats foe
+
 - [-] Finisher removed
 # didn't really like it that much
++ [+] Bane extra attack damage: 50% → 100%
 ! (!) Outbreak added
+! [R] Sow Discord effect reworked
 ```
 
 ## Baton
@@ -390,6 +401,7 @@ Fixer line
 + [+] Passive damage added to Fixer and adjusted
 
 + [+] Gymnast line can move and gains Canter after avoiding attacks
+~ [$] Big Shot renamed to Debutante
 
 - [-] Mastermind now has a maximum range
 ```
@@ -871,7 +883,7 @@ OV Arts
 ## Brawling
 ```diff
 C Rank
-~ [/] Particle Sword changed to Light magic damage
+~ [/] Scholar Blaster changed to Light magic damage
 
 A Rank
 - [-] Pile Bunker removed
@@ -896,14 +908,73 @@ OV Arts
 
 ## Fans (WIP)
 ```diff
+Auto
 ! [R] Reprisal Step reworked
+
+C Rank
+- [-] Shadow Parade removed
+~ [/] Night Raid changed to Dark magic damage
+
+A Rank
+- [-] Swallowtail removed
++ [+] Flower Step smash damage: 5 → 20% Max
+~ [/] Double Wind changed to Wind Mag Finesse damage
+~ [/] Mirage Ray light damage removed
+~ [~] Wild Festival folded into Scarlet Flamenco, but Scarlet Flamenco uses increased
+
+S Rank
+~ [/] Bleeding Petals changed to Earth damage
++ [+] Blossom Dance damage: 50% → 66%
+
+OV Arts
+- [-] Golden Dragon and Void Circle removed
+~ [$] Sapphire Dance renamed to Sapphire Wave
+! (!) Grazioso Zephyr added
+! (!) Heliodor Passion added
+! [R] Jet-Black Arabesque → Prominence Revolt effect reworked
 ```
 
 ## Whips (WIP)
 ```diff
-
+C Rank
+- [-] Schadenfreude removed
+! (!) Disruptive Wave added
++ [+] Livewire effect buffed
++ [+] Serpent's Bite moved to C tier and effect buffed
+~~~
 Storm Spin
+~ [/] Made Wind elemented and Finesse
++ [+] Effect buffed
+~~~
 
+A Rank
+- [-] Pandemic removed
++ [+] Destruction Barrage moved to A tier and effect buffed
+! (!) Gamma Blast added
+~ [/] Necktie effect adjusted
+~ [/] Starstrike effect and stats adjusted
+~~~
+Heat Haze
+- [-] Moved to A rank
+~ [/] Changed to Fire element and magic damage
+! [R] Effect reworked
+~~~
+
+S Rank
++ [+] Cruel Punishment moved to A rank and effect reworked
+~ [/] Hypnowhip changed to magic and High Mag, and stats adjusted
++ [+] Sadistic Spikes changed to Earth element, and effect buffed
+~~~
+Path of Thorns
+- [-] Moved to S rank
++ [+] Effect buffed
+~~~
+
+OV Arts
+! (!) Frusta Dominazione added
+! [R] Aetheryte Requiescat range and effect reworked
+! [R] Silver Gospel range and effect reworked
+! (!) Malice Nest added
 ```
 
 ## Movement
