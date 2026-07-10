@@ -589,7 +589,7 @@ Woodland Kin
 ! (!) Added
 # Stone effects put down natural terrain
 
-Shadowy Kin
+Shade Kin
 ! (!) Added
 # Slap a seal on someone
 ```
