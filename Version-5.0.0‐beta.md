@@ -266,7 +266,7 @@ Wicked Blow
 # wholly obsoleted by Laguz Adept, which can be taken at level 1 with the same class point cost and a lower skill requirement, alongside being stronger.
 ```
 
-## Stone (WIP)
+## Stone
 ```diff
 + [+] Stone Preservation now guarantees durability preservation when spending more than one
 ! (!) Spectral Wings, Pack Tactics, Twinkle Toes, Genetic Algorithm, and Terrify added at D rank
@@ -906,7 +906,7 @@ OV Arts
 ! [R] Orichalcum Crash effect reworked
 ```
 
-## Fans (WIP)
+## Fans
 ```diff
 Auto
 ! [R] Reprisal Step reworked
@@ -934,7 +934,7 @@ OV Arts
 ! [R] Jet-Black Arabesque → Prominence Revolt effect reworked
 ```
 
-## Whips (WIP)
+## Whips
 ```diff
 C Rank
 - [-] Schadenfreude removed
