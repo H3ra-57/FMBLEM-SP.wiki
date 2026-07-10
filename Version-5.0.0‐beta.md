@@ -919,7 +919,7 @@ A Rank
 - [-] Swallowtail removed
 + [+] Flower Step smash damage: 5 → 20% Max
 ~ [/] Double Wind changed to Wind Mag Finesse damage
-~ [/] Mirage Ray light damage removed
+~ [/] Mirage Ray light damage removed, and changed to Mag Miracle damage
 ~ [~] Wild Festival folded into Scarlet Flamenco, but Scarlet Flamenco uses increased
 
 S Rank
