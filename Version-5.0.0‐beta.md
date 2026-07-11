@@ -440,6 +440,7 @@ Pupil line
 + [+] Grants extra spell uses along element lines
 
 ~ [$] Fledgling's Flora renamed to Dryad's Branch
++ [+] Dryad line given terrain for Neutral Anima
 ```
 
 ## Dark
