@@ -1119,16 +1119,103 @@ OV Arts
 ! (!) Wicked King's March added
 ```
 
-## Movement
+## Laguz
 ```diff
+Auto
++ [+] Spirit Strike given element of user's choice
+
+C Rank
+~ [/] Rend moved to C rank and effect rebalanced
+
++ [+] Roost moved to C rank
+
++ [+] Riptide effect buffed
+! (!) Surging Strikes added
+
+! (!) Pounce added
+
++ [+] Dragonbreath granted range +1
++ [+] Dragon Tail effect buffed
+! (!) Scale Shot added
+
+B Rank
++ [+] Psyshield Bash given similar element clause of some OV arts
+
+A Rank
+! (!) Crush Claw added
+
+! (!) Esper Wing added
+
++ [+] Booyah Bomb effect buffed
++ [+] Shell Trap effect buffed
+
++ [+] Fell Stinger effect buffed
++ [+] Horn Toss effect buffed
+
++ [+] Apocalyptic Crash effect buffed
+
+S Rank
+! (!) Booming Cry added
+
+~ [$] Bleakwind renamed to Falcon Dive
+! (!) Wind God added
+
+! (!) Origin Pulse added
+
+! (!) Swarm added
+
+! (!) Foudryant added
+
++ [+] Geomancy effect buffed
+
+OV Arts
+! [R] Blood Moon moved to Stones OV
+! (!) Guillotine added
++ [+] Hoarfrost given multiple elements and better AOE damage
+! (!) Trump Card added
+```
+
+## (NEW) Stones
+```diff
+Auto
+
+C Rank
+
+A Rank
+
+OV Arts
+```
+
+## Magic
+```diff
+C Rank
+
+B Rank
+
+A Rank
+
+OV Arts
+```
+
+## Hybrid
+```diff
+Weapon-Agnostic
+
+Weapon-Specific
+```
+
+## Armor & Mount
+```diff
+~ [$] Split from Misc into its own category
 + [+] Heavy Press / Momentum / Shadow Wings changed to use the range of their base weapon
 + [+] Heavy Press / Momentum take less uses
 - [-] Shadow Wings takes more uses
++ [+] Triangle Attack requirements made less strict
 ```
 
-## Transform
+## Tactical
 ```diff
-~ [$] Bleakwind renamed to Falcon Dive
+~ [$] Split from Misc into its own category
 ```
 
 
