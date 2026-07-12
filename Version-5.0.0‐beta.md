@@ -1203,12 +1203,17 @@ OV Arts
 ## Magic
 ```diff
 C Rank
+! (!) Spectral Fist added for Anima
++ [+] Vengeant Blast moved to C Dark
 
 B Rank
++ [+] Chaotic Flare effect buffed
++ [+] Blinding Light moved to B Light
++ [+] Shield of Faith effect buffed
+! (!) All In added for Dark
 
 A Rank
-
-OV Arts
+! (!) Above and Beyond added for Light
 ```
 
 ## Hybrid
