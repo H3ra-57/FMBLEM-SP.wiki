@@ -80,6 +80,8 @@
 ! (!!!) Faekin, Constructkin, and Monsterkin added
 ! [R] Dragonkin/Beastkin abilities removed, and Dragon of Hope/Power/Wisdom and Fleetfoot/Trickster/Warpath Beast no longer learnable normally; instead, units may choose a Stone Lineage at E+, which increases in level at C+, A+, and S+
 + [+] Given a free learned ability at C rank and S rank
++ [+] Given a free Combat Art at C+ and A
++ [+] Stone Artifice given for free at B
 ! [R] Determined Ingenuity and Mystic Armory now made mutually exclusive, and learned automatically at B+
 ```
 
@@ -998,7 +1000,7 @@ S Rank
 ! (!) Turn-Around Punch added
 
 OV Arts
-- [-] Eviscerate removed
+! [R] Eviscerate moved to Stones
 ! [R] Vulcan Blast → Pale Rider effect reworked
 ! (!) Eternal Burst added
 ! (!) Gigaton Gunner added
@@ -1178,12 +1180,24 @@ OV Arts
 ## (NEW) Stones
 ```diff
 Auto
+Stone Artifice
+! [R] Moved to Automatic at B rank
++ [+] Stoneweaver rank requirements merged into Stone Artifice
++ [+] Base cost: 2000g → 1500g
++ [+] Upgrade upcharge removed
++ [+] HP cost removed
 
 C Rank
+! (!) Cupid Shot, Gear Grind, Shadow Sneak, and Spirit Pulse added
 
 A Rank
+! (!) Alluring Voice, Iron Bash, Night Daze, and Savage Ire added
 
 OV Arts
++ [+] Blood Moon effect reworked to work with Stones and buffed
+! (!) Dark Void added
++ [+] Eviscerate effect buffed
+! (!) Fleur Cannon added
 ```
 
 ## Magic
