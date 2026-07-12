@@ -1358,7 +1358,7 @@ STATUSES (WIP)
 
 ## Special
 ```diff
-~ [/] Limit Breaker wording adjusted
+~ [/] Limit Breaker → Metis's Tome wording adjusted
 ```
 
 
