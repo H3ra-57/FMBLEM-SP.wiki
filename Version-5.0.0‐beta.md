@@ -1019,7 +1019,7 @@ A Rank
 + [+] Flower Step smash damage: 5 → 20% Max
 ~ [/] Double Wind changed to Wind Mag Finesse damage
 ~ [/] Mirage Ray light damage removed, and changed to Mag Miracle damage
-~ [~] Wild Festival folded into Scarlet Flamenco, but Scarlet Flamenco uses increased
+~ [/] Wild Festival folded into Scarlet Flamenco, but Scarlet Flamenco uses increased
 
 S Rank
 ~ [/] Bleeding Petals changed to Earth damage
@@ -1074,6 +1074,49 @@ OV Arts
 ! [R] Aetheryte Requiescat range and effect reworked
 ! [R] Silver Gospel range and effect reworked
 ! (!) Malice Nest added
+```
+
+## Batons
+```diff
+Auto
++ [+] Charge Mov bonus and AOE range increased
+
+C Rank
+- [-] Vulture Seize removed
++ [+] Chroma Splatter now affects all allies within range
++ [+] Fleur Twirl now affects all allies within range
++ [+] Jammerjab now grants an extra attack when used with Flags
+! (!) Material Whirl added
+
+A Rank
+- [-] Hawk Baker and Bubble Blower removed
++ [+] Calamity King moved to A rank
+! (!) Freehand added
++ [+] Ice Sprinkle now affects all allies within AOE +1
+! (!) Jet-Black Flash added
++ [+] Sand Geyser effect changed to Parasols and buffed
+
+S Rank
+- [-] Vocalith removed
+- [-] Home Run Spirit moved to S rank and uses nerfed
++ [+] Windmill Strike given an effect with Flags
+~~~
+Smoke and Mirrors
++ [+] Moved to S rank
+- [-] Elements removed
++ [+] Changed to High Mag
+~~~
+Storm Barrel
++ [+] Moved to S rank
+- [-] Second hit and bonuses removed
++ [+] Parasol effect buffed- can be used while countering, and grants bonus counter range
+~~~
+
+OV Arts
+! (!) Grand Protection added
++ [+] Ruptured Heaven → Impressionism effect moved to Brushes and buffed
+! (!) Voix Forte added
+! (!) Wicked King's March added
 ```
 
 ## Movement
