@@ -1218,9 +1218,45 @@ A Rank
 
 ## Hybrid
 ```diff
+General
++ [+] Can be used with weapons and spells, with the extra cost coming from the unused
+- [-] Weapon-Specific extra uses generally increased
+
 Weapon-Agnostic
+! [R] Blazing Dragon → Vermilion Echo effect reworked
+- [-] Lightning Rod extra uses: 3 → 4
+~ [/] Frozen Star effect adjusted
++ [+] Crackerwhack effect buffed
++ [+] Sunset Burst effect buffed
+~ [~] Umbral Depths stats adjusted
 
 Weapon-Specific
++ [+] Vortex Thrust effect buffed
+! (!) Izanagi and Hallowed Point added
+
++ [+] Crucible Crash effect buffed
++ [+] Hell Wheel effect buffed
+! (!) Final Showdown added
+
+! (!) Negative Pulse added
+
+! [R] Storm Walker effect reworked
+! (!) Serpentine Storm and Biellmann Blizzard added
+
++ [+] Raging Demon effect buffed
+! (!) Voltaic Fists added
+
++ [+] Ancient Sun effect buffed
+! (!) Soul Heart added
+
+! (!) Yuki Onna and Fear Puppet added
+
+! (!) Heavenly Furnace and Holy Banner added
+```
+
+## Movement
+```diff
++ [+] Teleportation requirement: Dark S → Tactics S
 ```
 
 ## Armor & Mount
