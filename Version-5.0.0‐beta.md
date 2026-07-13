@@ -1378,17 +1378,50 @@ Necrodragon
 ```
 
 
-# TERRAIN (WIP)
+# TERRAIN
 ## General
 ```diff
 ! (!) Mov Needed noted on the table
 ```
+
 Natural
 ```diff
+! (!) Sacred Land and Gold Vein terrain added
 ```
 
-STATUSES (WIP)
+Non-Natural
+```diff
+! (!) Vulcan terrain added
+```
 
+Hazard
+```diff
+! (!) Stone Shards and Smoke terrain added
+```
+
+Magic
+```diff
+! (!) Malice Nest and Haze terrain added
+```
+
+
+# STATUSES
+Positive
+```diff
++ [+] Aggro damage reduction buffed
++ [+] Counter Heal+ healing increased
+```
+
+Negative
+```diff
+~ [/] Burn/+ Str reduction changed to physical damage reduction
+~ [/] Daze+ Crit multiplier reduced, but guarantees critical hits
+~ [/] Frostbite/+ Atk reduction changed to magical damage reduction
+~ [/] Painful Cuts/+ Def/Res reduction changed to taking more damage
+~ [/] Poison+ deals more damage
+~ [/] Shock/+ now makes it harder for unit to make follow-up attacks
+~ [$] Skill Seal renamed to Ability Seal
+```
 
 
 # CONSUMABLES
@@ -1405,5 +1438,4 @@ STATUSES (WIP)
 
 IN DEVELOPMENT
 - more S rank abilities for life skills, as stated before- tactics, smithing, and spellcraft remain. i have vague concepts of what they could do, but they're still incomplete ideas.
-- combat art revitalization, similar to DX. i've started on this already, but it may take a bit.
 - other things that you may or may not know...
