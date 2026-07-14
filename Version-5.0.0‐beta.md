@@ -124,8 +124,10 @@
 ## Axe
 ```diff
 + [+] Heavy Specialist stat bonuses: AS +5 → AS +5, Hit/Avo/Dodge +25
-+ [+] Brutal Strike now gives bonuses when initiating combat instead of needing advantage
+Brutal Strike
++ [+] Now gives bonuses when initiating combat instead of needing advantage, and has the blow clause
 # it can still be activated via being berserked
++ [+] Debuffs given to foe: Prt/Rsl -5 → Prt/Rsl -7, Mov -4, shove up to 2 spaces in any direction
 ```
 
 ## Knife
@@ -314,7 +316,7 @@ Wicked Blow
 + [+] Committed Strike Atk: 3 → 5
 + [+] Ignis buffed- can proc on any attack
 # i don't know why it was restricted to standard attacks for so long here
-+ [+] Quick Redesign moved to B rank
+! [R] Quick Redesign moved to B rank and reworked
 + [+] Mastermind and Paragon moved to A rank
 ```
 
