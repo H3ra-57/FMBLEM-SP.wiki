@@ -649,9 +649,9 @@ Undead One
 - [-] Explicit effectiveness against mount types removed
 ```
 
-## Reavers
+## Reavers & Gem Fan/Whip/Baton
 ```diff
-! [R] Now give Atk/Prt/Rsl +2 and Hit/Avo +20 against respective weapon type instead of advantage/disadvantage
+! [R] Now give conditional Atk/Prt/Rsl and Hit/Avo instead of advantage/disadvantage
 ```
 
 ## C Rank Magic Bow/Knife/Gauntlets/Fan/Whip
@@ -682,10 +682,36 @@ Undead One
 ! (!) Tantō and Kanzashi added at A rank
 ```
 
+## Fan
+```diff
+~ [R] Yomi deals damage, and effect adjusted to compensate
++ [+] Shimmering Fan/+ conditional Hit/Avo bonus: +20/+40 → +50
+! (!) Neko-te Tessen added at A rank
+```
+
 ## Whip
 ```diff
++ [+] Biting/Sapping/Crushing/Enfeebling Whips effects buffed
++ [+] Dousing Whip/+ conditional Hit/Avo bonus: +20/+40 → +50
 - [-] Rosebloom effect nerfed
 # maybe infinite immobilization is a little silly
++ [+] Gespenst effect buffed
+```
+
+## Baton
+```diff
++ [+] Remarkable Baton/+ uses increased
+
+Flags
+! [R] Secondary effect changed
+
+! (!) Razor-Wing Flag and Faerie Flag added
+
+Parasols
+! [R] Secondary effect changed
+# all numbers on them are generally scaled up
+
+! (!) Ward Parasol added
 ```
 
 ## Tomes
@@ -744,13 +770,17 @@ Rototiller
 
 ## Light
 ```diff
++ [+] Sunrise Palm Def/Res boost: +4 → +5
 - [-] Lay on Hands uses and effect nerfed
 # less uses are gained from use up abilities
++ [+] Hammerne effect buffed
 ```
 
 ## Dark
 ```diff
++ [+] Crematorium ally damage: 50% → 33%
 + [+] Haures Mt and Crit buffed
++ [+] Quietus Doom damage: 30 → 45
 ```
 
 ## Hybrid
@@ -759,11 +789,36 @@ Rototiller
 ~ [=] Starlight now specifies prepared spells
 ```
 
+## Laguz
+```diff
++ [+] Galdr of Bliss effect buffed
++ [+] Galdr of Sorrow effect buffed
++ [+] Galdr of Valor effect buffed
++ [+] Galdr of Release effect buffed
+```
+
 ## (NEW!) Stones
 ```diff
 ~ [=] Dragonstone/Beaststone and Leviathanstone/Beastrune Mt/Hit/Crit/Wt normalized
 ! (!) Faestone/Constructstone/Monsterstone and Seeliestone/Golemstone/Monsterrune added
+# Almost every stone given an effect buff
+- [-] Clipstone effect nerfed; Clipstone+ unchanged
+~ [/] Slayerstone made effective against Stonekin
+- [-] Divinestone/Fellstone monster effectiveness removed
+! [R] Divinestone/Fellstone effect reworked
 + [+] Ministone/+ Mov penalty removed
+```
+
+## Gambits
+```diff
++ [+] All uses increased by 1
++ [+] Aerial Lure, Hoplite Advance, Linked Horses, Battleground Café, Absolute Defense, Mad Melee, Noxious Bomb, Sonorous Magic, and Flash-Fire Volley effect buffed
+```
+
+## Unarmed Attacks
+```diff
++ [+] Unarmed Potential/Soul lines effects buffed
++ [+] Unarmed Remedy line changed to Aid healing type
 ```
 
 
