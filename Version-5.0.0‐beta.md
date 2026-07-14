@@ -334,7 +334,7 @@ Wicked Blow
 
 ## Smithing
 ```diff
-! (!) Ultraboost added (WIP)
+! (!) Ultraboost added
 + [+] Quick Fix buffed
 ```
 
