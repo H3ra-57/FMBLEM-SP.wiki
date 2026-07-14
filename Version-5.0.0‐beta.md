@@ -645,6 +645,7 @@ Undead One
 ## Elemental Swords/Lances/Axes/Blades
 ```diff
 + [+] Earth weapons given explicit effectiveness against Insects
+~ [/] Earth weapons+ give Con instead of Mag
 - [-] Explicit effectiveness against mount types removed
 ```
 
@@ -653,8 +654,19 @@ Undead One
 ! [R] Now give Atk/Prt/Rsl +2 and Hit/Avo +20 against respective weapon type instead of advantage/disadvantage
 ```
 
+## C Rank Magic Bow/Knife/Gauntlets/Fan/Whip
+```diff
++ [+] Can now be used as a spell of an Anima element when upgraded
+
+## Sword
+```diff
++ [+] Practice Katana/+ Spd bonus: +3/+5 → +4/+7
++ [+] Elemental Blades+ stat bonuses: +5 → +7
+```
+
 ## Lance
 ```diff
++ [+] Guard Naginata/+ Def/Res bonuses: +3/+5 → +4/+6
 + [+] Longspear now forgeable from Short Spear
 + [+] Bold Naginata/+ Mt buffed
 ```
@@ -662,6 +674,12 @@ Undead One
 ## Axe
 ```diff
 + [+] Swordslayer/+ conditional Hit/Avo bonus: +30/+50 → +50/+75
+```
+
+## Knife
+```diff
++ [+] Magemasher/+ Res bonuses: +4/+7 → +5/+8
+! (!) Tantō and Kanzashi added at A rank
 ```
 
 ## Whip
