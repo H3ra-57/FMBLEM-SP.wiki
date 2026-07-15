@@ -358,6 +358,7 @@ Wicked Blow
 ```diff
 - [-] Essence Focus abilities and Arcane Aura now exclude prepared spells
 + [+] Residual Mana bonus: Atk +5, Hit +20 → Atk +7, Hit +25
++ [+] Transmute omniboost: +3 → +4
 + [+] Arcane Aura now grants Strength
 ! (!) Metamagic added
 ```
