@@ -1557,5 +1557,4 @@ Negative
 ```
 
 
-IN DEVELOPMENT
-- other things that you may or may not know...
+# WHAT'S NEXT?- other things that you may or may not know...
