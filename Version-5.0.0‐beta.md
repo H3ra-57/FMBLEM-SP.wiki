@@ -9,9 +9,11 @@
 ~ (*) Bugfix
 # Note
 ```
+Special thanks to Buster and Anushu for their work on DX
 # HOW TO PLAY
 - Typos fixed
-- Unit Creation guide added
+- Unit Creation and Advancement guide added
+- Keywords section added
 
 
 # NEW RULES
@@ -86,7 +88,7 @@
 
 ## (NEW!!) Stones
 ```diff
-! (!) Officially added to SP
+! (!) Officially added to SP- Credit to GSM and Casey for their initial iteration
 # these patch notes will be comparing them to their iterations in Coalition/Pact
 ! (!!!) Faekin, Constructkin, and Monsterkin added
 ! [R] Dragonkin/Beastkin abilities removed, and Dragon of Hope/Power/Wisdom and Fleetfoot/Trickster/Warpath Beast no longer learnable normally; instead, units may choose a Stone Lineage at E+, which increases in level at C+, A+, and S+
@@ -707,6 +709,7 @@ Undead One
 
 ## Fan
 ```diff
+- [-] All Drill Wt slightly increased
 ~ [R] Yomi deals damage, and effect adjusted to compensate
 + [+] Shimmering Fan/+ conditional Hit/Avo bonus: +20/+40 → +50
 ! (!) Neko-te Tessen added at A rank
