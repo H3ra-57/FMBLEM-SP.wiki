@@ -66,11 +66,22 @@
 
 
 # SKILLS
+## Weapons
+```diff
++ [+] Gains a combat art of choice at S
+```
+
+## Magic
+```diff
++ [+] Gains a combat art of choice at A
+```
+
 ## Transform
 ```diff
 ~ (*) No longer refers to Stake Your Claim, an ability that does not exist
 ! [R] Hidden Arsenal and Stake Your Pride now made mutually exclusive
 # will be elaborated on later, but now they're essentially upgrades to Natural Branch
++ [+] Gains a combat art of choice at S
 ```
 
 ## (NEW!!) Stones
@@ -79,8 +90,8 @@
 # these patch notes will be comparing them to their iterations in Coalition/Pact
 ! (!!!) Faekin, Constructkin, and Monsterkin added
 ! [R] Dragonkin/Beastkin abilities removed, and Dragon of Hope/Power/Wisdom and Fleetfoot/Trickster/Warpath Beast no longer learnable normally; instead, units may choose a Stone Lineage at E+, which increases in level at C+, A+, and S+
-+ [+] Given a free learned ability at C rank and S rank
-+ [+] Given a free Combat Art at C+ and A
++ [+] Given a free learned ability at C
++ [+] Given a free Combat Art at C+, A, and S
 + [+] Stone Artifice given for free at B
 ! [R] Determined Ingenuity and Mystic Armory now made mutually exclusive, and learned automatically at B+
 ```
@@ -1290,10 +1301,13 @@ Stone Artifice
 + [+] HP cost removed
 
 C Rank
-! (!) Cupid Shot, Gear Grind, Shadow Sneak, and Spirit Pulse added
+! (!) Cupid Shot, Gear Grind, Shadow Sneak, Spirit Pulse, and Torrential Roar added
 
 A Rank
-! (!) Alluring Voice, Iron Bash, Night Daze, and Savage Ire added
+! (!) Alluring Voice, Dust, Heaven's Fall, Iron Bash, and Night Daze added
+
+S Rank
+! (!) Atrocity, Brave Lion, Mistdancer, Savage Ire, and Titanic Might added
 
 OV Arts
 + [+] Blood Moon effect reworked to work with Stones and buffed
