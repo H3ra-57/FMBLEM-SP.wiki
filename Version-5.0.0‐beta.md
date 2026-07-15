@@ -340,6 +340,14 @@ Wicked Blow
 + [+] Quick Fix buffed
 ```
 
+## Spellcraft
+```diff
+- [-] Essence Focus abilities and Arcane Aura now exclude prepared spells
++ [+] Residual Mana bonus: Atk +5, Hit +20 → Atk +7, Hit +25
++ [+] Arcane Aura now grants Strength
+! (!) Metamagic added
+```
+
 
 # CLASSES
 ## Universal
