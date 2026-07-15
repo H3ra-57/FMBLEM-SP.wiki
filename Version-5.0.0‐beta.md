@@ -886,7 +886,7 @@ Rototiller
 ```
 
 ## Ring
-```diffs
+```diff
 ! (!) Dodge Ring added
 # yeah. it's dogshit. what of it?
 ! (!) Body Ring and Hardy Bands added
