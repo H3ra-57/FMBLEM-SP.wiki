@@ -9,7 +9,7 @@
 ~ (*) Bugfix
 # Note
 ```
-Special thanks to Buster and Anushu for their work on DX
+## Special thanks to Buster and Anushu for their work on DX.
 # HOW TO PLAY
 - Typos fixed
 - Unit Creation and Advancement guide added
