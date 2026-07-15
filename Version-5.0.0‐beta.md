@@ -1558,5 +1558,4 @@ Negative
 
 
 IN DEVELOPMENT
-- more S rank abilities for life skills, as stated before- tactics and spellcraft remain. i have vague concepts of what they could do, but they're still incomplete ideas.
 - other things that you may or may not know...
