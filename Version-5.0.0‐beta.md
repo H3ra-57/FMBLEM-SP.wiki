@@ -333,7 +333,7 @@ Wicked Blow
 ! [R] Quick Redesign moved to B rank and reworked
 + [+] Mastermind and Paragon moved to A rank
 ! (!) Master-Class Maneuver added
-+ [+] Schemer's Guile added
++ [+] Schemer's Guile buffed
 ```
 
 ## Survival
