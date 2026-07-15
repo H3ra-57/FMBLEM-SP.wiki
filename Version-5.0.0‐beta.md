@@ -683,6 +683,7 @@ Undead One
 ## C Rank Magic Bow/Knife/Gauntlets/Fan/Whip
 ```diff
 + [+] Can now be used as a spell of an Anima element when upgraded
+```
 
 ## Sword
 ```diff
