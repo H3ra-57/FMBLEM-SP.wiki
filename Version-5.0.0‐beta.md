@@ -318,6 +318,8 @@ Wicked Blow
 # i don't know why it was restricted to standard attacks for so long here
 ! [R] Quick Redesign moved to B rank and reworked
 + [+] Mastermind and Paragon moved to A rank
+! (!) Master-Class Maneuver added
++ [+] Schemer's Guile added
 ```
 
 ## Survival
@@ -828,9 +830,9 @@ Rototiller
 ## General
 ```diff
 ! [R] Scaling adjusted
-  # now have 6 tiers each, similar to standard weapons
-  # Tower Shield & Armor accessories now share armor rank requirements
-  # Stat & effect adjustments made to each kind of armor accessory
+# now have 6 tiers each, similar to standard weapons
+# Tower Shield & Armor accessories now share armor rank requirements
+# Stat & effect adjustments made to each kind of armor accessory
 ```
 
 ## Headwear
@@ -877,9 +879,26 @@ Rototiller
 
 ## (NEW!) Stones
 ```diff
-~ [=] Dragonstone/Beaststone and Leviathanstone/Beastrune Wt normalized
+~ [=] Dragonstone/Beaststone and Leviathanstone/Beastrune Mt/Hit/Crit/Wt normalized
 ! (!) Faestone/Constructstone/Monsterstone and Seeliestone/Golemstone/Monsterrune added
+# Almost every stone given an effect buff
+- [-] Clipstone effect nerfed; Clipstone+ unchanged
+~ [/] Slayerstone made effective against Stonekin
+- [-] Divinestone/Fellstone monster effectiveness removed
+! [R] Divinestone/Fellstone effect reworked
 + [+] Ministone/+ Mov penalty removed
+```
+
+## Boots
+```diff
++ [+] SXP restriction: not Armored, Mounted, Flying, or Transformed → not Armored or Mounted
++ [+] Heavy Boots now gives immunity to any status that restricts actions
+```
+
+## Skills
+```diff
+~ [/] Gembound Necklace material: Demonite → Deific Alloy
+# i was changing the icon and i didn't want to make a demonite version of the new mercantile icon. lol
 ```
 
 
