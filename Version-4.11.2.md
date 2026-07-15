@@ -17,3 +17,11 @@ WEAPONS
 Misc
 - Unarmed Blow line effect added
 > now can be used for free when making a follow-up
+
+BUGS
+
+COMBAT ARTS
+- fixed bug where Bleeding Petals was still listed as removed despite being readded
+
+ACCESSORIES
+- fixed bug where Deep Quiver retained an activation rate cap
