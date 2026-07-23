@@ -48,6 +48,21 @@ Mag Avo: Atk Spd * 0.5 + Lck → Atk Spd * 0.5 + Lck * 1.25
 ```
 
 
+# LINEAGES
+## Dragonkin
+```diff
+~ (*) Dragon of Wisdom Lv 3 wording fixed
+```
+
+
+# SUMMONS
+## Anima
+```diff
+~ (*) Drake spell list fixed
+# I don't know how I keep messing it up lmao
+```
+
+
 # CONSUMABLES
 ## Tonics
 ```diff
