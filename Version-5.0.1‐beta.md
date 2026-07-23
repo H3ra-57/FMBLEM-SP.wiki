@@ -15,7 +15,7 @@
 - Base Con adjusted; universal +2 removed
 - Formulas adjusted:
 ```diff
-Crit: Dex * 0.8 + Lck * 0.1 → Dex * 0.85 + Lck * 0.15
+Crit:    Dex * 0.8 + Lck * 0.1 → Dex * 0.85 + Lck * 0.15
 Avo:     Atk Spd + Lck * 0.5 → Atk Spd * 1.25 + Lck * 0.5
 Mag Avo: Atk Spd * 0.5 + Lck → Atk Spd * 0.5 + Lck * 1.25
 ```
