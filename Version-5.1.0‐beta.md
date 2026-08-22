@@ -138,7 +138,7 @@ Inner Peace
 ! [R] Chain Lightning reworked
 # this is one I'm worried to implement. people who have used Chain Lightning LOVE Chain Lightning- hell, I love Chain Lighning- so I don't want to just take it out back. 
 ! [R] Headwind effect reworked
-- [-] Frozen Core effect reworked
+! [R] Frozen Core effect reworked
 ~ [/] Land's Wrath end of turn hit removed, but end of combat hit now deals damage to Flying units 
 
 + [+] Rainbow Blessing Mag/Dex/Lck and Hit/Avo: +7, +20 → +8, +25
