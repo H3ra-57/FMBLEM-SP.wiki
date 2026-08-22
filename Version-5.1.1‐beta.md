@@ -32,7 +32,7 @@
 
 ## Core Spells
 ```diff
-* (*) Fixed spelling error with Garuda's Wings
+~ (*) Fixed spelling error with Garuda's Wings
 ```
 
 ## Astra Spells
