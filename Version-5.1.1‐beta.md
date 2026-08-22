@@ -14,6 +14,8 @@
 ## Anima
 ```diff
 + [+] Headwind now grants Wind spells movement on the target before being cast
+- [-] Frozen Core spell restoration effect reverted
+# unit cooked too hard. dish burnt. ow.
 ```
 
 ## Astra
