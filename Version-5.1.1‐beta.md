@@ -58,5 +58,6 @@
 ## Hybrid Spells
 ```diff
 + [+] Avalon can use Combat Arts even if the spell would go to negative uses by doing so
+~ (*) Fixed issue where Elemental Ward did not wear off
 ~ [$] Nocturne description clarified
 ```
