@@ -18,10 +18,50 @@
 # unit cooked too hard. dish burnt. ow.
 ```
 
+## Core
+```diff
+- [-] Apostacy removed
+# this shit was incomprehensible ASS!
+! (!) Golden Heart added at A rank
+- [-] Limit Breaker limited to once per turn
+~~~
+Will of Today
++ [+] Stats: Mag/Dex/Lck +10, Hit/Crit/Avo +20 → Mag/Dex/Lck +12, Hit/Crit/Avo +25
+! [R] Spell limit drawback reworked
+~~~
+```
+
 ## Astra
 ```diff
 - [-] Shining Embrace all stats debuff & buff: -5, +8 → -3, +4
 # this was. how did i let this slide.
+~~~
+Vision of Tomorrow
++ [+] Stats: Mag/Spd/Lck +10, Healing +20 → Mag/Spd/Lck +12, Healing +25
+! [R] Spell limit drawback reworked
+~~~
+```
+
+## Chaos
+```diff
+- [-] Mayhem and Sleight of Flesh removed
+! (!) Otherworld Tomb added at B rank
+- [-] Abstract Away damage reduction: 100% → 50%
+! (!) Malevolent Shrine added at A rank
+# something something domain expansion. i say, as if i didn't specifically look up names of domain expansions from jjk
+~~~
+Stories of Yesterday
++ [+] Stats: Str/Mag/Def/Res/Cha +7 → Str/Mag/Def/Res/Cha +10
+! [R] Spell limit drawback reworked
+~~~
+```
+
+
+# CLASSES
+## Core
+```diff
+- [-] Apostacy removed
+! (!) Golden Heart added at Level 20 A rank
 ```
 
 
