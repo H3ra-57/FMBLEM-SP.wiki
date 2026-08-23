@@ -46,7 +46,7 @@ Vision of Tomorrow
 ```diff
 - [-] Mayhem and Sleight of Flesh removed
 ! (!) Otherworld Tomb added at B rank
-- [-] Abstract Away damage reduction: 100% → 50%
++ [+] Abstract Away activation rate: Lck/2% → Lck*.75%
 ! (!) Malevolent Shrine added at A rank
 # something something domain expansion. i say, as if i didn't specifically look up names of domain expansions from jjk
 ~~~
