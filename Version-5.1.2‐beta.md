@@ -22,5 +22,6 @@
 # WEAPONS
 ## Chaos Spells
 ```diff
+~ (*) Minus World given a hit rate
 + [+] Reverse → Despair has less benefit for foes
 ```
