@@ -11,6 +11,12 @@
 ```
 
 # ABILITIES
+## Dark
+```diff
+- [-] Beast Witch adjusted in ruling, and limited to one summon at once
+# this is essentially how it's been used in Fable, so i think codifying it that way is a little more fair
+```
+
 ## Chaos
 ```diff
 + [+] Abstract Away moved to C rank and buffed
