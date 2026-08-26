@@ -25,6 +25,18 @@
 ```
 
 
+# CLASSES
+## Light
+```diff
+~ (*) Fixed an issue where Diviner line did not give its conditional AS
+```
+
+## Stone
+```diff
+~ (*) Fixed an issue where Adaptive Shift line did not give its conditional Crit/Avo/Dodge
+```
+
+
 # WEAPONS
 ## Chaos Spells
 ```diff
