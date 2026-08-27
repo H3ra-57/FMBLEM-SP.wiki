@@ -1,0 +1,1 @@
+- Fixed an issue where the Summoned Unit page did not check the summoner's level
