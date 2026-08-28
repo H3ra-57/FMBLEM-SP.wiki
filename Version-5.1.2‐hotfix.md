@@ -1,2 +1,3 @@
 - Fixed an issue where Spark Steps erroneously gave Mag Atk +20 instead of Mag Avo +20
 - Fixed an issue where the Summoned Unit page did not check the summoner's level
+- Fixed an issue where Croseus did not have a hit rate
