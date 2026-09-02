@@ -4,6 +4,7 @@
 - Fixed an issue where Croseus did not have a hit rate
 - Fixed an issue where conditional physical hit bonuses from weapons were being counted extra
 - Fixed an issue where Meteor Light did not give Range +2
+- Catastrophe (Hybrid) renamed to Delta Force
 
 # Emergency Balance
 # CLASSES
