@@ -5,6 +5,7 @@
 - Fixed an issue where conditional physical hit bonuses from weapons were being counted extra
 - Fixed an issue where Meteor Light did not give Range +2
 - Catastrophe (Hybrid) renamed to Delta Force
+- Fixed an issue where Fusillade erroneously had AOE 2 instead of AOE 1
 
 # Emergency Balance
 # CLASSES
