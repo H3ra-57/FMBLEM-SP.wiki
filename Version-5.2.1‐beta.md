@@ -205,6 +205,11 @@ Undead One
 - [-] Acting while downed moved later, and given -50% Mov penalty
 ```
 
+## Marked
+```diff
+- [-] Undead Mark Negative HP now only scales off of base HP
+```
+
 
 # COMBAT ARTS
 ## General
