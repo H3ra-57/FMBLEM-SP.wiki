@@ -165,7 +165,7 @@ Guard Dog line
 
 ## Anima
 ```diff
-+ [+] Mage line Con penalty removed
++ [+] Mage line Def penalty removed
 ```
 
 ## Light
