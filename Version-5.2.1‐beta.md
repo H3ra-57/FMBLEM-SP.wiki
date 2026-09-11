@@ -76,6 +76,11 @@ Holmgang
 - [-] Biased Cognition Range bonus: +1 → 0
 ```
 
+## Light
+```diff
++ [+] Divine Intervention given clause on Light Hybrid spells
+```
+
 ## Stone
 > oops! part 2
 ```diff
